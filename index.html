@@ -142,7 +142,7 @@ section{padding:112px 0;scroll-margin-top:var(--nav-h)}
 
 /* ---------- HERO ---------- */
 .hero{padding:calc(var(--nav-h) + 72px) 0 104px;min-height:100svh;display:flex;align-items:center;position:relative;overflow:hidden;
-  background-image:radial-gradient(800px 500px at 88% 10%,rgba(22,184,200,.18),transparent 60%),radial-gradient(600px 400px at 0% 100%,rgba(242,138,36,.08),transparent 60%),linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+  background-image:radial-gradient(800px 500px at 88% 10%,rgba(22,184,200,.14),transparent 60%),radial-gradient(600px 400px at 0% 100%,rgba(242,138,36,.07),transparent 60%),linear-gradient(var(--grid-line) 1px,transparent 1px),linear-gradient(90deg,var(--grid-line) 1px,transparent 1px);
   background-size:auto,auto,56px 56px,56px 56px}
 .hero>.wrap{position:relative;z-index:1}
 .swoosh{position:absolute;left:0;right:0;bottom:0;width:100%;height:140px;pointer-events:none}
@@ -433,7 +433,7 @@ footer a:hover{color:var(--text)}
 <main id="main">
 
 <!-- HERO -->
-<section class="hero band" id="top">
+<section class="hero" id="top">
   <svg class="swoosh" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true"><path d="M-20 128 C 420 150, 980 120, 1460 18" stroke="#16B8C8" stroke-width="2.5" fill="none" opacity=".55"/><path d="M-20 136 C 520 150, 1060 128, 1460 64" stroke="#16B8C8" stroke-width="1" fill="none" opacity=".25"/></svg>
   <div class="wrap" style="width:100%">
     <div class="hero-grid">
@@ -455,7 +455,7 @@ footer a:hover{color:var(--text)}
       </div>
 
       <!-- Live workflow visual -->
-      <div class="flow reveal d2" aria-label="Illustration of an automated lead-routing workflow: webhook, enrichment, Claude classification, then CRM and Slack" role="img">
+      <div class="flow band reveal d2" aria-label="Illustration of an automated lead-routing workflow: webhook, enrichment, Claude classification, then CRM and Slack" role="img">
         <div class="flow-bar"><i></i><i></i><i></i><span class="name">lead-routing.flow</span><span class="live">running</span></div>
         <svg viewBox="0 0 360 250" aria-hidden="true">
           <path id="w1" class="wire" d="M136 42 H224"/>
