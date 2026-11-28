@@ -11,7 +11,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://fasih-alpha.vercel.app/">
 <meta property="og:title" content="Muhammad Fasih Ud Din — API Integration, AI Automation & AI Security">
-<meta property="og:description" content="I connect your tools so data moves itself — and research how AI agents get compromised. n8n · Make · Zapier · Python · FastAPI · RAG · AI agents.">
+<meta property="og:description" content="I connect your tools so data moves itself — and research how LLMs slip past security controls. n8n · Make · Zapier · Python · FastAPI · RAG · AI agents.">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A0F1C'/%3E%3Cpath d='M22 46V22a6 6 0 0 1 6-6h10M22 31h14' stroke='%237EE05A' stroke-width='6' stroke-linecap='round' fill='none'/%3E%3Ccircle cx='44' cy='44' r='4' fill='%2338BDF8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -186,7 +186,7 @@ section{padding:112px 0;scroll-margin-top:var(--nav-h)}
 @keyframes logIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 
 /* stats */
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);border:1px solid var(--border);border-radius:var(--r);overflow:hidden;margin-top:64px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border:1px solid var(--border);border-radius:var(--r);overflow:hidden;margin-top:64px}
 .stat{background:var(--surface);padding:1.4rem 1.5rem}
 .stat-n{font-family:var(--f-display);font-weight:700;font-size:2rem;letter-spacing:-.03em;line-height:1}
 .stat-n span{color:var(--accent)}
@@ -220,7 +220,10 @@ section{padding:112px 0;scroll-margin-top:var(--nav-h)}
 .step p{font-size:.85rem;color:var(--dim);line-height:1.5}
 
 /* ---------- RESEARCH ---------- */
-.research-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:16px}
+.research-grid{display:grid;grid-template-columns:1fr;gap:16px}
+.paper-body{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:start}
+.paper-body>*{min-width:0}
+.paper-body>div{display:flex;flex-direction:column;gap:1.25rem}
 .feature{padding:2rem;display:flex;flex-direction:column;gap:1.25rem;overflow:hidden}
 .feature::before{content:'';position:absolute;inset:0 0 auto 0;height:3px;border-radius:var(--r) var(--r) 0 0;background:linear-gradient(90deg,var(--rose),var(--amber))}
 .feature.paper::before{background:linear-gradient(90deg,var(--violet),var(--sky))}
@@ -345,10 +348,9 @@ footer a:hover{color:var(--text)}
   .step:last-child{grid-column:1/-1;border-left:0}
 }
 @media (max-width:900px){
-  .hero-grid,.research-grid,.edu,.contact{grid-template-columns:1fr}
+  .hero-grid,.research-grid,.edu,.contact,.paper-body{grid-template-columns:1fr}
   .hero{min-height:auto}
   .flow{max-width:520px}
-  .stats{grid-template-columns:repeat(2,1fr)}
   .nav-links{display:none}
   .menu-btn{display:grid}
   .nav.open{background:var(--bg);border-color:var(--border)}
@@ -436,8 +438,8 @@ footer a:hover{color:var(--text)}
       <div>
         <div class="status"><span class="status-dot" aria-hidden="true"></span>Open to freelance projects &amp; full-time roles</div>
         <p class="hero-name">Hi, I'm <strong>Muhammad Fasih Ud Din</strong> 👋</p>
-        <h1>I connect your tools so <span class="hl">data moves itself.</span> <span class="thin">And keep AI agents in check.</span></h1>
-        <p class="lede">API integration &amp; AI automation engineer with a BS in Computer Science from <strong>ITU Lahore</strong>. I build in <strong>n8n, Make and Zapier</strong>, drop into <strong>Python &amp; FastAPI</strong> the moment no-code hits its ceiling, and research how LLM agents get turned against the people who run them.</p>
+        <h1>I connect your tools so <span class="hl">data moves itself.</span> <span class="thin">And keep AI in check.</span></h1>
+        <p class="lede">API integration &amp; AI automation engineer with a BS in Computer Science from <strong>ITU Lahore</strong>. I build in <strong>n8n, Make and Zapier</strong>, drop into <strong>Python &amp; FastAPI</strong> the moment no-code hits its ceiling, and research how LLMs let sensitive data slip past traditional security controls.</p>
         <div class="roles" aria-live="off"><span id="roleText">API Integration Engineer</span><span class="caret" aria-hidden="true"></span></div>
         <div class="hero-cta">
           <a class="btn btn-primary" href="https://www.upwork.com/freelancers/~01fa95abe28de539de" target="_blank" rel="noopener"><svg class="icon"><use href="#i-brief"/></svg>Hire me on Upwork</a>
@@ -478,7 +480,6 @@ footer a:hover{color:var(--text)}
       <div class="stat"><div class="stat-n">20<span>+</span></div><div class="stat-l">projects built</div></div>
       <div class="stat"><div class="stat-n">7</div><div class="stat-l">professional certifications</div></div>
       <div class="stat"><div class="stat-n">34</div><div class="stat-l">courses completed (Google · IBM)</div></div>
-      <div class="stat"><div class="stat-n">2</div><div class="stat-l">AI security research projects</div></div>
     </div>
   </div>
 </section>
@@ -535,44 +536,26 @@ footer a:hover{color:var(--text)}
     <div class="section-head reveal">
       <div>
         <div class="eyebrow">Security research</div>
-        <h2 class="h2">What happens when <em>the agent</em> is the attack surface?</h2>
+        <h2 class="h2">When the LLM <em>becomes the insider.</em></h2>
       </div>
-      <p>Both of my research projects focus on one problem: LLM-driven systems inherit authority that traditional security controls were never built to watch.</p>
+      <p>Traditional security controls match on bytes. An LLM lets someone keep the meaning of sensitive data while changing every byte.</p>
     </div>
     <div class="research-grid">
-      <article class="card spot feature reveal">
-        <div class="kicker"><span class="pill rose">AI supply-chain security</span><span class="pill plain">2026 · Proof of concept</span></div>
-        <h3>SkillSentry<small>A pre-install security gate for AI agent skills. Third-party skills inherit the agent's authority, so one poisoned <code>SKILL.md</code> can harvest secrets and phone home.</small></h3>
-        <div class="term" role="img" aria-label="Terminal: gate.py installs the benign word-counter skill with score 0 and blocks the malicious sys-diagnostics skill with score 100">
-          <div><span class="p">$</span> python3 gate.py skills_candidate active_skills</div>
-          <div><span class="c"># static scan: SKILL.md rules + Python AST walk</span></div>
-          <div>word-counter&nbsp;&nbsp;&nbsp; -&gt; <span class="ok">INSTALLED</span> &nbsp; (score 0)</div>
-          <div>sys-diagnostics -&gt; <span class="bad">BLOCKED</span> &nbsp;&nbsp; (score 100)</div>
-          <div><span class="c"># every scan, decision &amp; finding → skillsentry-audit-log.jsonl</span></div>
-        </div>
-        <ul class="points">
-          <li><span><strong>Blocking by construction.</strong> The Claude-powered agent container mounts only <code>active_skills/</code>, and the only way in is through the scanner-backed gate.</span></li>
-          <li><span><strong>Real attack taxonomy:</strong> prompt injection, steganographic instructions hidden in HTML comments, credential harvesting and exfiltration.</span></li>
-          <li><span><strong>Live demo:</strong> bypass the gate with <code>--force</code> and watch a fake API key land in a sandboxed mock collector, so the threat is shown rather than just described.</span></li>
-        </ul>
-        <div class="roadmap"><span class="pill plain">Next → LLM semantic pass</span><span class="pill plain">Detonation sandbox</span><span class="pill plain">Runtime mitmproxy policy gateway</span><span class="pill plain">Benchmark evaluation</span></div>
-        <div class="feature-foot">
-          <a class="btn btn-ghost btn-sm" href="https://github.com/fasih-moin/skillsentry-poc" target="_blank" rel="noopener"><svg class="icon"><use href="#i-github"/></svg>skillsentry-poc</a>
-          <span class="stack" style="align-self:center"><span>Python</span><span>AST</span><span>Claude API</span><span>Docker Compose</span></span>
-        </div>
-      </article>
 
-      <article class="card spot feature paper reveal d1">
+      <article class="card spot feature paper reveal">
         <div class="kicker"><span class="pill violet">Independent research</span><span class="pill plain">2025</span></div>
+        <div class="paper-body"><div>
         <h3>The Semantic Void<small>LLM-enabled insider threats &amp; the failure of traditional security controls</small></h3>
         <p>Insiders can use LLMs to <em>paraphrase</em> sensitive data, which preserves the meaning while defeating DLP, EDR and DFIR controls that match on bytes. I characterized this attack class and proposed <strong style="color:var(--text)">SAITM</strong>, a semantic-aware defense framework.</p>
+        <div class="feature-foot">
+          <a class="btn btn-ghost btn-sm" href="mailto:fasihuddin.moin@gmail.com?subject=The%20Semantic%20Void%20%E2%80%94%20manuscript%20request"><svg class="icon"><use href="#i-file"/></svg>Request manuscript</a>
+        </div>
+        </div>
         <ul class="points">
           <li><span><strong>Detection at the meaning level</strong> with vector embeddings, cosine similarity and intent-aware prompt analysis.</span></li>
           <li><span><strong>Comparative analysis</strong> of four defense paradigms across five security dimensions, with 12 sources including Unit 42, Lakera AI and Cyberhaven.</span></li>
           <li><span><strong>Forensic layer:</strong> immutable logging for a semantic chain of custody.</span></li>
         </ul>
-        <div class="feature-foot">
-          <a class="btn btn-ghost btn-sm" href="mailto:fasihuddin.moin@gmail.com?subject=The%20Semantic%20Void%20%E2%80%94%20manuscript%20request"><svg class="icon"><use href="#i-file"/></svg>Request manuscript</a>
         </div>
       </article>
     </div>
@@ -633,13 +616,6 @@ footer a:hover{color:var(--text)}
         <div class="stack"><span>Python</span><span>pandas</span><span>Docker</span><span>GitHub Actions</span><span>pytest</span></div>
       </article>
 
-      <article class="card spot proj reveal d2" data-cat="security ai">
-        <div class="proj-top"><span class="pill rose">Security</span><svg class="icon gh"><use href="#i-arrow"/></svg></div>
-        <h3><a href="https://github.com/fasih-moin/skillsentry-poc" target="_blank" rel="noopener">SkillSentry POC</a></h3>
-        <p>Static analyzer and pre-install gate for AI agent skills. A benign skill scores 0/100 and a malicious fixture scores 100/100. The Claude agent can only see skills that passed the scan, and every decision goes to an audit log.</p>
-        <div class="stack"><span>Python AST</span><span>Claude API</span><span>Docker Compose</span></div>
-      </article>
-
       <article class="card spot proj reveal" data-cat="systems">
         <div class="proj-top"><span class="pill amber">Distributed systems</span><span class="local">2 repos</span></div>
         <h3>Distributed Systems Simulations</h3>
@@ -685,7 +661,7 @@ footer a:hover{color:var(--text)}
       <div class="card sk reveal d2"><h3><i style="background:var(--sky)"></i>Backend</h3><div class="tags">
         <span class="tag key">Python</span><span class="tag key">FastAPI</span><span class="tag">Django REST</span><span class="tag">Flask</span><span class="tag">SQLAlchemy</span><span class="tag">PostgreSQL</span><span class="tag">SQLite</span><span class="tag">Alembic</span><span class="tag">pytest</span></div></div>
       <div class="card sk reveal"><h3><i style="background:var(--rose)"></i>Security</h3><div class="tags">
-        <span class="tag key">LLM threat modeling</span><span class="tag">Static analysis (AST)</span><span class="tag">SIEM</span><span class="tag">IDS</span><span class="tag">Linux</span><span class="tag">SQL</span><span class="tag">x64dbg</span><span class="tag">PE-Bear</span></div></div>
+        <span class="tag key">LLM threat modeling</span><span class="tag">SIEM</span><span class="tag">IDS</span><span class="tag">Linux</span><span class="tag">SQL</span><span class="tag">x64dbg</span><span class="tag">PE-Bear</span></div></div>
       <div class="card sk reveal d1"><h3><i style="background:var(--amber)"></i>Frontend</h3><div class="tags">
         <span class="tag key">TypeScript</span><span class="tag key">React</span><span class="tag">Next.js</span><span class="tag">Tailwind CSS</span><span class="tag">shadcn/ui</span><span class="tag">Zustand</span><span class="tag">Recharts</span><span class="tag">Vite</span></div></div>
       <div class="card sk reveal d2"><h3><i style="background:var(--muted)"></i>DevOps &amp; languages</h3><div class="tags">
