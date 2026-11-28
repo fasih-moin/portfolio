@@ -1,0 +1,12 @@
+# Private documents — kept local, never deployed
+certs/
+transcript/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Vercel
+.vercel
